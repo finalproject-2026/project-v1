@@ -1,0 +1,7 @@
+id,place_id,fact_key,scope,value,source_label,source_url,verified_at,verified_by,observed_on,action
+chandrapur-mahakali-temple-name,chandrapur-mahakali-temple,name,default,Mahakali Temple,Chandrapur District Administration,https://chanda.nic.in/en/places-of-interest/,2026-12-10,Codex online review,,
+chandrapur-mahakali-temple-category,chandrapur-mahakali-temple,category,default,temple,Chandrapur District Administration,https://chanda.nic.in/en/places-of-interest/,2026-12-10,Codex online review,,
+chandrapur-mahakali-temple-site,chandrapur-mahakali-temple,site_coordinates,default,"{""longitude"":79.3040572,""latitude"":19.9428097}",OpenStreetMap contributors,https://www.openstreetmap.org/node/4339744602,2026-12-10,Codex online review,,
+chandrapur-anchaleshwar-temple-name,chandrapur-anchaleshwar-temple,name,default,Anchaleshwar Temple,Chandrapur District Administration,https://chanda.nic.in/en/tourist-place/anchaleshwar-temple/,2026-12-10,Codex online review,,
+chandrapur-anchaleshwar-temple-category,chandrapur-anchaleshwar-temple,category,default,temple,Chandrapur District Administration,https://chanda.nic.in/en/tourist-place/anchaleshwar-temple/,2026-12-10,Codex online review,,
+chandrapur-anchaleshwar-temple-site,chandrapur-anchaleshwar-temple,site_coordinates,default,"{""longitude"":79.3030908,""latitude"":19.9459785}",OpenStreetMap contributors,https://www.openstreetmap.org/node/4339753792,2026-12-10,Codex online review,,

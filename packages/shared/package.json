@@ -1,0 +1,17 @@
+{
+  "name": "@guide/shared",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./workbook": "./src/workbook.ts",
+    "./catalog": "./src/catalog.ts",
+    "./planner": "./src/planner.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "zod": "^4.0.0"
+  }
+}

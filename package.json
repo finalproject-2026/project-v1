@@ -1,0 +1,23 @@
+{
+  "name": "chandrapur-guide",
+  "private": true,
+  "packageManager": "pnpm@10.32.1",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "dev": "pnpm -r --parallel --if-present run dev",
+    "typecheck": "pnpm -r run typecheck",
+    "test": "pnpm --filter @guide/api run test",
+    "db:up": "docker compose up -d --wait db",
+    "db:check": "docker compose exec -T db psql -U guide -d guide -c \"SELECT PostGIS_Full_Version();\"",
+    "db:check:embedded": "pnpm --filter @guide/api run test test/postgis.test.ts",
+    "db:stop": "docker compose stop db",
+    "workbook:validate": "pnpm --filter @guide/api run workbook:validate",
+    "workbook:import": "pnpm --filter @guide/api run workbook:import",
+    "db:migrate": "pnpm --filter @guide/api run db:migrate"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.3"
+  }
+}

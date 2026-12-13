@@ -1,0 +1,30 @@
+{
+  "name": "@guide/api",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "start": "tsx src/server.ts",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "workbook:validate": "tsx src/workbook/validate.ts",
+    "workbook:import": "tsx src/db/cli.ts import",
+    "db:migrate": "tsx src/db/cli.ts migrate"
+  },
+  "dependencies": {
+    "@guide/shared": "workspace:*",
+    "csv-parse": "6.2.1",
+    "drizzle-orm": "0.45.2",
+    "fastify": "^5.0.0",
+    "pg": "^8.23.1",
+    "tsx": "^4.20.0"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.3",
+    "@electric-sql/pglite-postgis": "^0.3.3",
+    "@types/node": "^22.0.0",
+    "@types/pg": "^8.23.1",
+    "drizzle-kit": "0.31.10",
+    "vitest": "^4.0.0"
+  }
+}

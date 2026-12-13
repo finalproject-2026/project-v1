@@ -1,0 +1,301 @@
+{
+  "status": "Research draft for editorial review",
+  "locale": "en",
+  "source_checked_on": "2026-12-10",
+  "verification_scope": "Verified_at records a comparison with the cited online source. There has been no field visit or operator confirmation by the researcher. Null values display as “Not available yet”.",
+  "editorial_review": {
+    "checked_on": "2026-12-10",
+    "reviewed_by": "Codex (online source review)",
+    "spots": [
+      {
+        "spot_key": "chandrapur-mahakali-temple",
+        "name_and_story": "The district supports the name, the two images including the reclining figure below ground, and the importance of Tuesday worship.",
+        "name_and_story_source_url": "https://chanda.nic.in/en/places-of-interest/",
+        "entrance_notes": "The Inland Waterways Authority report identifies the Hanuman entrance as the front entrance. The OSM point (19.9428097, 79.3040572) is tagged as a tourist attraction. The reviewed references leave the front gate position unresolved.",
+        "entrance_description_source_url": "https://iwai.nic.in/sites/default/files/8747428235NW-78%20Penganga-Wardha%20River%20Final%20FSR_0.pdf#page=71",
+        "mapped_temple_source_url": "https://www.openstreetmap.org/node/4339744602",
+        "visitor_entrance_coordinates": null
+      },
+      {
+        "spot_key": "chandrapur-anchaleshwar-temple",
+        "name_and_story": "The district supports the name, the temple's location outside the Gond fort and the account of Nandi facing the sanctum.",
+        "name_and_story_source_url": "https://chanda.nic.in/en/tourist-place/anchaleshwar-temple/",
+        "entrance_notes": "The district's entrance photo has no embedded GPS coordinates. OSM separately maps the temple (19.9459785, 79.3030908) and the historic city gate (19.9459397, 79.3022518). The reviewed references leave the public temple gate position unresolved.",
+        "entrance_photo_source_url": "https://chanda.nic.in/en/gallery/gallery_anchaleshwar_temple/",
+        "mapped_temple_source_url": "https://www.openstreetmap.org/node/4339753792",
+        "mapped_city_gate_source_url": "https://www.openstreetmap.org/node/4339749895",
+        "visitor_entrance_coordinates": null
+      }
+    ]
+  },
+  "district_context": [
+    {
+      "field": "preferred_visit_season",
+      "value": "October to March for cooler sightseeing weather",
+      "scope": "Chandrapur district; general visitor guidance, not a temple access rule",
+      "source_label": "Maharashtra Department of Tourism · Chandrapur",
+      "source_url": "https://maharashtratourism.gov.in/districts/chandrapur/",
+      "verified_at": "2026-12-09",
+      "verified_by": "Codex (online source review)"
+    }
+  ],
+  "spots": [
+    {
+      "spot_key": "chandrapur-mahakali-temple",
+      "facts": [
+        {
+          "field": "name",
+          "value": "Mahakali Temple",
+          "scope": "Chandrapur city, Maharashtra",
+          "source_label": "Chandrapur District Administration · Places of Interest",
+          "source_url": "https://chanda.nic.in/en/places-of-interest/",
+          "verified_at": "2026-12-09",
+          "verified_by": "Codex (online source review)"
+        },
+        {
+          "field": "story",
+          "value": "The shrine has two images of the goddess. One stands upright, while the other reclines below ground. Tuesday is a particularly important day of worship here.",
+          "scope": "English story for the spot sheet",
+          "source_label": "Chandrapur District Administration · Places of Interest",
+          "source_url": "https://chanda.nic.in/en/places-of-interest/",
+          "verified_at": "2026-12-09",
+          "verified_by": "Codex (online source review)"
+        },
+        {
+          "field": "entrance_landmarks",
+          "value": "The district describes a rear entrance with Ganesh and a Shani shrine, and another entrance associated with Hanuman.",
+          "scope": "Orientation; confirm the public arrival gate",
+          "source_label": "Chandrapur District Administration · Places of Interest",
+          "source_url": "https://chanda.nic.in/en/places-of-interest/",
+          "verified_at": "2026-12-09",
+          "verified_by": "Codex (online source review)"
+        },
+        {
+          "field": "festival_note",
+          "value": "The April fair draws pilgrims around Hanuman Jayanti. The district describes queues lasting several hours at festival time.",
+          "scope": "Festival context only; check the dates for the travel year",
+          "source_label": "Chandrapur District Administration · Places of Interest",
+          "source_url": "https://chanda.nic.in/en/places-of-interest/",
+          "verified_at": "2026-12-09",
+          "verified_by": "Codex (online source review)"
+        },
+        {
+          "field": "suggested_visit_minutes",
+          "value": {
+            "min": 60,
+            "max": 120
+          },
+          "scope": "Publisher's suggested visit; festival waiting time is separate",
+          "source_label": "Zilla Parishad Chandrapur · Tourism",
+          "source_url": "https://zpchandrapur.maharashtra.gov.in/en/tourism/",
+          "verified_at": "2026-12-09",
+          "verified_by": "Codex (online source review)"
+        },
+        {
+          "field": "seasonal_access_note",
+          "value": "The council lists no closed season.",
+          "scope": "No weekly or daily schedule specified",
+          "source_label": "Zilla Parishad Chandrapur · Tourism",
+          "source_url": "https://zpchandrapur.maharashtra.gov.in/en/tourism/",
+          "verified_at": "2026-12-09",
+          "verified_by": "Codex (online source review)"
+        },
+        {
+          "field": "photo",
+          "value": {
+            "title": "Mahakali chandrapur.JPG",
+            "subject": "Reclining goddess at Mahakali Temple",
+            "creator": "GunjanJaiswal",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "credit": "GunjanJaiswal / Wikimedia Commons, CC BY-SA 4.0",
+            "reuse": "Link the file and license, credit the creator, identify edits and share adaptations under the same or a compatible license."
+          },
+          "scope": "File-level metadata; no image copied",
+          "source_label": "Wikimedia Commons · Mahakali chandrapur.JPG",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Mahakali_chandrapur.JPG",
+          "verified_at": "2026-12-09",
+          "verified_by": "Codex (online source review)"
+        }
+      ],
+      "unknowns": {
+        "visitor_entrance_coordinates": null,
+        "current_admission_by_visitor_class_inr": null,
+        "mandatory_extras_inr": null,
+        "regular_opening_intervals": null,
+        "weekly_closed_days": null,
+        "last_entry_local": null,
+        "nearest_bus_stand_verified_by_road": null,
+        "nearest_railway_station_verified_by_road": null,
+        "bus_stand_to_entrance_car_minutes": null,
+        "railway_station_to_entrance_car_minutes": null,
+        "site_specific_best_months": null
+      },
+      "research_leads": [
+        {
+          "purpose": "Approximate monument location for field identification only",
+          "latitude": 19.9428,
+          "longitude": 79.304,
+          "source_label": "Monuments of National Importance in Nagpur circle · N-MH-N48 (community inventory)",
+          "source_url": "https://en.wikipedia.org/wiki/List_of_Monuments_of_National_Importance_in_Nagpur_circle"
+        },
+        {
+          "purpose": "Rail connection lead",
+          "detail": "The 2023 Utsav listing places Chandrapur railway station 4 km from the event. Recheck the road distance and time to the chosen public gate. Its free ticket and hours apply to the 2023 event.",
+          "source_label": "Ministry of Tourism · Chandrapur Mahakali Temple Utsav, 7–8 April 2023",
+          "source_url": "https://utsav.gov.in/public/view-event/chandrapur-mahakali-temple-utsav-1"
+        },
+        {
+          "purpose": "Regular darshan: verify fee and evening closing time",
+          "detail": "Two private listings describe free ordinary entry and morning and evening sessions, but differ on evening close (21:00 and 20:30 respectively). Visitor classes, mandatory extras and last entry are unconfirmed.",
+          "sources": [
+            {
+              "source_label": "Devalayam · Mahakali Temple Chandrapur",
+              "source_url": "https://devalayam.app/temples/mahakali-temple-chandrapur"
+            },
+            {
+              "source_label": "Private visitor guide · Mahakali Mandir Chandrapur",
+              "source_url": "https://www.tadobanationalpark.in/mahakali-mandir-chandrapur.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "spot_key": "chandrapur-anchaleshwar-temple",
+      "facts": [
+        {
+          "field": "name",
+          "value": "Anchaleshwar Temple",
+          "scope": "Chandrapur city, Maharashtra",
+          "source_label": "Chandrapur District Administration · Anchaleshwar Temple (English)",
+          "source_url": "https://chanda.nic.in/en/tourist-place/anchaleshwar-temple/",
+          "verified_at": "2026-12-09",
+          "verified_by": "Codex (online source review)"
+        },
+        {
+          "field": "story",
+          "value": "Outside Chandrapur’s Gond fort stands a shrine to Shiva. Look near the entrance for Nandi: the bull faces inward toward the sanctuary.",
+          "scope": "English story for the spot sheet",
+          "source_label": "Chandrapur District Administration · Anchaleshwar Temple (English)",
+          "source_url": "https://chanda.nic.in/en/tourist-place/anchaleshwar-temple/",
+          "verified_at": "2026-12-09",
+          "verified_by": "Codex (online source review)"
+        },
+        {
+          "field": "festival_note",
+          "value": "Maha Shivaratri is an occasion for special worship here.",
+          "scope": "Cultural context; annual date and special hours need a separate notice",
+          "source_label": "Zilla Parishad Chandrapur · Tourism",
+          "source_url": "https://zpchandrapur.maharashtra.gov.in/en/tourism/",
+          "verified_at": "2026-12-09",
+          "verified_by": "Codex (online source review)"
+        },
+        {
+          "field": "suggested_visit_minutes",
+          "value": {
+            "min": 60,
+            "max": 120
+          },
+          "scope": "Publisher's suggested visit",
+          "source_label": "Zilla Parishad Chandrapur · Tourism",
+          "source_url": "https://zpchandrapur.maharashtra.gov.in/en/tourism/",
+          "verified_at": "2026-12-09",
+          "verified_by": "Codex (online source review)"
+        },
+        {
+          "field": "seasonal_access_note",
+          "value": "The council describes year-round access.",
+          "scope": "No weekly or daily schedule specified",
+          "source_label": "Zilla Parishad Chandrapur · Tourism",
+          "source_url": "https://zpchandrapur.maharashtra.gov.in/en/tourism/",
+          "verified_at": "2026-12-09",
+          "verified_by": "Codex (online source review)"
+        },
+        {
+          "field": "reported_station_distance_km",
+          "value": 3,
+          "scope": "Chandrapur railway station to the temple; distance method and gate unspecified",
+          "source_label": "Chandrapur District Administration · Anchaleshwar Temple (English)",
+          "source_url": "https://chanda.nic.in/en/tourist-place/anchaleshwar-temple/",
+          "verified_at": "2026-12-09",
+          "verified_by": "Codex (online source review)"
+        },
+        {
+          "field": "reported_airport_distance_km",
+          "value": 148,
+          "scope": "Nagpur Airport to the temple; distance method unspecified",
+          "source_label": "Chandrapur District Administration · Anchaleshwar Temple (English)",
+          "source_url": "https://chanda.nic.in/en/tourist-place/anchaleshwar-temple/",
+          "verified_at": "2026-12-09",
+          "verified_by": "Codex (online source review)"
+        },
+        {
+          "field": "photo",
+          "value": {
+            "title": "0101421 Anchaleswar Mahadev Temple, Chandrapur Fort, Maharashtra 002.jpg",
+            "creator": "Ms Sarah Welch",
+            "license": "CC0 1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "credit": "Ms Sarah Welch / Wikimedia Commons, CC0 1.0"
+          },
+          "scope": "File-level metadata; photo camera coordinates do not establish a visitor entrance",
+          "source_label": "Wikimedia Commons · Anchaleswar Mahadev Temple, photo 002",
+          "source_url": "https://commons.wikimedia.org/wiki/File:0101421_Anchaleswar_Mahadev_Temple,_Chandrapur_Fort,_Maharashtra_002.jpg",
+          "verified_at": "2026-12-09",
+          "verified_by": "Codex (online source review)"
+        }
+      ],
+      "unknowns": {
+        "visitor_entrance_coordinates": null,
+        "current_admission_by_visitor_class_inr": null,
+        "mandatory_extras_inr": null,
+        "regular_opening_intervals": null,
+        "weekly_closed_days": null,
+        "last_entry_local": null,
+        "nearest_bus_stand_verified_by_road": null,
+        "nearest_railway_station_verified_by_road": null,
+        "bus_stand_to_entrance_car_minutes": null,
+        "railway_station_to_entrance_car_minutes": null,
+        "site_specific_best_months": null,
+        "bus_depot_distance_km": null
+      },
+      "research_leads": [
+        {
+          "purpose": "Approximate monument location for field identification only",
+          "latitude": 19.94592,
+          "longitude": 79.30318,
+          "source_label": "State Protected Monuments in Maharashtra · S-MH-66 (community inventory)",
+          "source_url": "https://en.wikipedia.org/wiki/List_of_State_Protected_Monuments_in_Maharashtra"
+        },
+        {
+          "purpose": "Resolve bus distance before publishing",
+          "origin": "Chandrapur Bus Depot",
+          "observations": [
+            {
+              "distance_km": 3,
+              "source_label": "Chandrapur District Administration · Anchaleshwar Temple (English)",
+              "source_url": "https://chanda.nic.in/en/tourist-place/anchaleshwar-temple/"
+            },
+            {
+              "distance_km": 2.5,
+              "source_label": "Chandrapur District Administration · Anchaleshwar Temple (Marathi)",
+              "source_url": "https://chanda.nic.in/tourist-place/अंचलेश्वर_मंदिर/"
+            }
+          ],
+          "question": "Which departure point and public gate were used? Record distance and car minutes separately."
+        }
+      ]
+    }
+  ],
+  "inter_spot_leg": {
+    "from": "chandrapur-mahakali-temple",
+    "to": "chandrapur-anchaleshwar-temple",
+    "mode": "car",
+    "road_distance_m": null,
+    "duration_minutes": null,
+    "cost_inr": null,
+    "planner_ready": false,
+    "field_request": "Pin both public entrances. Record departure, arrival, parking and any final walk separately. If testing a return, measure the reverse direction as well."
+  }
+}
